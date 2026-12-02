@@ -1,77 +1,76 @@
-# Benjamin Solis
+# Benjamín Solís
 
-### Computer Engineering Student · Software Developer · Builder
+### Computer Engineering student · Universidad de los Andes (Chile)
+
+I build software that turns complex problems into clear, useful experiences.
 
 <p align="left">
-  <a href="https://github.com/Benjamin-solis"><img src="https://komarev.com/ghpvc/?username=Benjamin-solis&style=for-the-badge&color=0e75b6" alt="Profile views"/></a>
   <a href="mailto:basolis@miuandes.cl"><img src="https://img.shields.io/badge/Available%20for%20opportunities-0e75b6?style=for-the-badge" alt="Available for opportunities"/></a>
+  <a href="https://www.linkedin.com/in/benjamin-alonso-solis-duran"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
-> I build software that turns complex problems into clear, useful experiences.
+## Featured projects
 
-I'm a Computer Engineering student at **Universidad de los Andes (Chile)**, focused on creating products and systems with strong technical foundations, thoughtful interfaces, and real-world impact.
+### 🚗 Carpool UAndes — [code](https://github.com/Benjamin-solis/carpool-uandes) · [live demo](https://carpool-uandes-au6v1i.freebuff.site)
 
-## What I build
+Ride-sharing prototype for UAndes students: a driver publishes a trip with their car and available seats, passengers book a seat, and both follow the route on real street maps with a live pickup countdown. Address autocomplete, street routing and animated cars are wired end to end.
 
-- Web and mobile applications
-- Data-driven systems and database solutions
-- Software architecture and maintainable backends
-- Applied AI and machine learning experiments
-- Interfaces designed around people, not just features
-
-## Selected work
+`Next.js 15` `React 19` `TypeScript` `Tailwind CSS 4` `Leaflet` `OpenStreetMap` `Photon + OSRM`
 
 <table>
   <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/Benjamin-solis/UniTrato">UniTrato</a></h3>
-      <p>A software project developed to solve a real university problem through a structured, collaborative product approach.</p>
-      <sub>Software engineering · Product thinking · Collaboration</sub>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/Benjamin-solis/carpool-uandes">carpool-uandes</a></h3>
-      <p>A university-focused project exploring mobility, connection, and practical digital experiences.</p>
-      <sub>TypeScript · Application development · UX</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/Benjamin-solis/solis-berrios-eda3">solis-berrios-eda3</a></h3>
-      <p>A technical project focused on solving computational problems with clear structure and efficient implementation.</p>
-      <sub>C++ · Algorithms · Data structures</sub>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/ICC-4204-202620-Grupo1/Proyecto-DualCampus">Proyecto DualCampus</a></h3>
-      <p>A collaborative academic project where software development meets real user needs and team delivery.</p>
-      <sub>Full-stack development · Teamwork · Delivery</sub>
-    </td>
+    <td><img src="https://raw.githubusercontent.com/Benjamin-solis/carpool-uandes/main/docs/buscar-direccion.png" width="230" alt="Address search with suggestions"/><br/><sub>Destination search with live suggestions</sub></td>
+    <td><img src="https://raw.githubusercontent.com/Benjamin-solis/carpool-uandes/main/docs/conductor-mapa.png" width="230" alt="Driver on route with their car"/><br/><sub>Driver on route, with their car</sub></td>
+    <td><img src="https://raw.githubusercontent.com/Benjamin-solis/carpool-uandes/main/docs/pasajero-recogida.png" width="230" alt="Passenger with pickup countdown"/><br/><sub>Pickup with a real countdown</sub></td>
   </tr>
 </table>
 
-<a href="https://github.com/Benjamin-solis?tab=repositories">→ Explore all repositories</a>
+### 🛒 UniTrato — [code](https://github.com/Benjamin-solis/UniTrato)
+
+Buy-and-sell marketplace for university students, taken from problem definition to a working product: listings, profiles and product flows backed by a real database.
+
+`TypeScript` `React` `Vite` `Supabase` `PWA`
+
+### 🏫 Proyecto DualCampus — [code](https://github.com/ICC-4204-202620-Grupo1/Proyecto-DualCampus) · [live demo](https://proyecto-dualcampus-woad.vercel.app/)
+
+Team course project (ICC-4204) built with a real delivery workflow — issues, pull requests and reviews across a multi-person team.
+
+`TypeScript` `Full-stack` `Teamwork`
+
+### 🧩 Data structures & algorithms — [EDA](https://github.com/Benjamin-solis/solis-berrios-eda) · [EDA 3](https://github.com/Benjamin-solis/solis-berrios-eda3)
+
+C++ implementations of core data structures and algorithms, built from scratch with CMake.
+
+`C++` `Algorithms` `Data structures` `CMake`
+
+<details>
+<summary>More repositories</summary>
+
+- **[mold3d](https://github.com/Benjamin-solis/mold3d)** — e-commerce site for a 3D printing company in Chile: catalog, cart, WhatsApp checkout (`HTML` `CSS` `JavaScript`).
+- **[apolostore](https://github.com/Benjamin-solis/apolostore)** — online store and inventory app with authentication and a responsive UI (`Ruby on Rails` `PostgreSQL` `Devise` `Tailwind`).
+
+</details>
 
 ## Toolbox
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,react,nodejs,rails,postgres,docker,git,github" alt="Technical skills"/>
+  <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,react,nextjs,nodejs,rails,postgres,docker,git,github&perline=12" alt="Technical skills"/>
 </p>
-
-## Currently exploring
-
-**Software architecture** · **Applied AI** · **Data-driven products** · **UI/UX**
-
-I care about clean code, good documentation, useful abstractions, and the small details that make software feel effortless to use.
 
 ## GitHub activity
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Benjamin-solis&show_icons=true&hide_border=true&theme=tokyonight" height="165" alt="Benjamin's GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Benjamin-solis&show_icons=true&hide_border=true&theme=tokyonight" height="165" alt="GitHub stats"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Benjamin-solis&layout=compact&hide_border=true&theme=tokyonight" height="165" alt="Top languages"/>
 </p>
 
-## Let's build something meaningful
+## What I care about
 
-If you're working on an interesting product, technical challenge, or opportunity, I'd love to connect.
+Clean code, documentation that respects the reader's time, useful abstractions, and the small details that make software feel effortless to use.
+
+Currently exploring **software architecture**, **applied AI**, **data-driven products** and **UI/UX**.
+
+## Let's build something meaningful
 
 - [LinkedIn](https://www.linkedin.com/in/benjamin-alonso-solis-duran)
 - [Email](mailto:basolis@miuandes.cl)
