@@ -46,6 +46,7 @@ C++ implementations of core data structures and algorithms, built from scratch w
 <details>
 <summary>More repositories</summary>
 
+- **[CaBeFlix](https://github.com/Benjamin-solis/CaBeFlix)** — shared movie and series library with accounts, per-user data isolation and a server-side TMDB proxy (`JavaScript` `Supabase` `Cloudflare Pages`).
 - **[mold3d](https://github.com/Benjamin-solis/mold3d)** — e-commerce site for a 3D printing company in Chile: catalog, cart, WhatsApp checkout (`HTML` `CSS` `JavaScript`).
 - **[apolostore](https://github.com/Benjamin-solis/apolostore)** — online store and inventory app with authentication and a responsive UI (`Ruby on Rails` `PostgreSQL` `Devise` `Tailwind`).
 
