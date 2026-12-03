@@ -37,16 +37,15 @@ Team course project (ICC-4204) built with a real delivery workflow — issues, p
 
 `TypeScript` `Full-stack` `Teamwork`
 
-### 🧩 Data structures & algorithms — [EDA](https://github.com/Benjamin-solis/solis-berrios-eda) · [EDA 3](https://github.com/Benjamin-solis/solis-berrios-eda3)
+### 🍿 CaBeFlix — [code](https://github.com/Benjamin-solis/CaBeFlix)
 
-C++ implementations of core data structures and algorithms, built from scratch with CMake.
+Shared movie and series library built with plain JavaScript — no framework, no build step. Search and filters, per-episode progress, accounts with per-user data isolation, and a server-side TMDB proxy so the API token never reaches the browser.
 
-`C++` `Algorithms` `Data structures` `CMake`
+`JavaScript` `Supabase Auth` `Row Level Security` `Cloudflare Pages Functions` `TMDB`
 
 <details>
 <summary>More repositories</summary>
 
-- **[CaBeFlix](https://github.com/Benjamin-solis/CaBeFlix)** — shared movie and series library with accounts, per-user data isolation and a server-side TMDB proxy (`JavaScript` `Supabase` `Cloudflare Pages`).
 - **[mold3d](https://github.com/Benjamin-solis/mold3d)** — e-commerce site for a 3D printing company in Chile: catalog, cart, WhatsApp checkout (`HTML` `CSS` `JavaScript`).
 - **[apolostore](https://github.com/Benjamin-solis/apolostore)** — online store and inventory app with authentication and a responsive UI (`Ruby on Rails` `PostgreSQL` `Devise` `Tailwind`).
 
